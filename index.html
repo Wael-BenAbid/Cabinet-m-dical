@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cabinet Médical Al Amal : médecine générale, pédiatrie, cardiologie et dermatologie à Tunis.">
+    <title>Accueil - Cabinet Médical Al Amal</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== En-tête : barre d'informations + menu de navigation ===== -->
+    <header class="sticky-top">
+        <div class="barre-info py-2">
+            <div class="container d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <span>📍 12 rue de la Santé, Tunis</span>
+                <span>📞 <a href="tel:+21671000000">71 000 000</a> &nbsp;|&nbsp; 🕗 Lun - Sam : 8h - 18h</span>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-cabinet">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.svg" alt="Logo du cabinet">
+                    Cabinet Al Amal
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="medecins.html">Médecins</a></li>
+                        <li class="nav-item"><a class="nav-link" href="horaires.html">Horaires &amp; tarifs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <a class="btn btn-accent ms-lg-3 mt-2 mt-lg-0" href="rendez-vous.html">Prendre rendez-vous</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===== Carrousel Bootstrap ===== -->
+        <div id="carrousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carrousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositive 1"></button>
+                <button type="button" data-bs-target="#carrousel" data-bs-slide-to="1" aria-label="Diapositive 2"></button>
+                <button type="button" data-bs-target="#carrousel" data-bs-slide-to="2" aria-label="Diapositive 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/slide-accueil.svg" class="d-block w-100" alt="Croix médicale et tracé de battement de cœur">
+                    <div class="carousel-caption">
+                        <h2>Votre santé, notre priorité</h2>
+                        <p>Des soins de qualité, proches de chez vous, pour toute la famille.</p>
+                        <a href="services.html" class="btn btn-light">Nos services</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/slide-equipe.svg" class="d-block w-100" alt="Illustration de l'équipe médicale">
+                    <div class="carousel-caption">
+                        <h2>Une équipe à votre écoute</h2>
+                        <p>Quatre médecins spécialistes réunis dans un même cabinet.</p>
+                        <a href="medecins.html" class="btn btn-light">Découvrir l'équipe</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/slide-rdv.svg" class="d-block w-100" alt="Calendrier de rendez-vous">
+                    <div class="carousel-caption">
+                        <h2>Rendez-vous en ligne</h2>
+                        <p>Réservez votre consultation en quelques clics.</p>
+                        <a href="rendez-vous.html" class="btn btn-accent">Réserver</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carrousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Précédent</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carrousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Suivant</span>
+            </button>
+        </div>
+
+        <!-- ===== Jumbotron : présentation du cabinet ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="jumbotron-cabinet">
+                    <h1 class="display-6">Bienvenue au Cabinet Médical Al Amal</h1>
+                    <p class="lead">
+                        Depuis 2010, notre cabinet accueille les patients de tous âges dans un cadre
+                        moderne et chaleureux. Consultations, suivi, prévention : nous vous accompagnons
+                        à chaque étape.
+                    </p>
+                    <hr>
+                    <p>Urgence ? Appelez le <strong>190</strong> (SAMU). Pour une consultation, réservez en ligne.</p>
+                    <a class="btn btn-cabinet btn-lg" href="rendez-vous.html">Prendre rendez-vous</a>
+                    <a class="btn btn-outline-secondary btn-lg ms-sm-2 mt-2 mt-sm-0" href="horaires.html">Voir les horaires</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Cartes : services principaux ===== -->
+        <section class="section section-claire">
+            <div class="container">
+                <h2 class="titre-section">Nos services</h2>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3">
+                        <article class="card carte text-center p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">🩺</span>
+                                <h3 class="h5 card-title">Médecine générale</h3>
+                                <p class="card-text">Consultations, bilans de santé et suivi des maladies chroniques.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <article class="card carte text-center p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">👶</span>
+                                <h3 class="h5 card-title">Pédiatrie</h3>
+                                <p class="card-text">Suivi de croissance, vaccinations et soins des enfants.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <article class="card carte text-center p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">❤️</span>
+                                <h3 class="h5 card-title">Cardiologie</h3>
+                                <p class="card-text">Électrocardiogramme, échographie et prévention cardiaque.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <article class="card carte text-center p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">🧴</span>
+                                <h3 class="h5 card-title">Dermatologie</h3>
+                                <p class="card-text">Soins de la peau, dépistage et traitement de l'acné.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a class="btn btn-cabinet" href="services.html">Tous les services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Chiffres clés ===== -->
+        <section class="section">
+            <div class="container">
+                <h2 class="titre-section">Le cabinet en chiffres</h2>
+                <div class="row text-center g-4">
+                    <div class="col-6 col-md-3">
+                        <p class="chiffre mb-0">15</p>
+                        <p>années d'expérience</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <p class="chiffre mb-0">4</p>
+                        <p>médecins spécialistes</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <p class="chiffre mb-0">8 000+</p>
+                        <p>patients suivis</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <p class="chiffre mb-0">6j/7</p>
+                        <p>ouvert du lundi au samedi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Pied de page ===== -->
+    <footer class="pied-page">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h2>Cabinet Médical Al Amal</h2>
+                    <p>Des soins de proximité pour toute la famille, dans un cadre moderne et bienveillant.</p>
+                </div>
+                <div class="col-md-4">
+                    <h2>Liens rapides</h2>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="medecins.html">Médecins</a></li>
+                        <li><a href="horaires.html">Horaires &amp; tarifs</a></li>
+                        <li><a href="rendez-vous.html">Rendez-vous</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h2>Contact</h2>
+                    <address>
+                        12 rue de la Santé, 1002 Tunis<br>
+                        Tél : <a href="tel:+21671000000">71 000 000</a><br>
+                        E-mail : <a href="mailto:contact@cabinet-alamal.tn">contact@cabinet-alamal.tn</a>
+                    </address>
+                </div>
+            </div>
+            <p class="copyright mb-0">&copy; 2026 Cabinet Médical Al Amal - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
