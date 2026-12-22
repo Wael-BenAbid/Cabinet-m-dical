@@ -1,0 +1,406 @@
+/* =========================================================
+   Cabinet Médical Al Amal - Feuille de style personnalisée
+   Complète Bootstrap 5 : couleurs, typographie, composants
+   ========================================================= */
+
+/* ---------- 1. Variables (identité visuelle) ---------- */
+:root {
+  --couleur-principale: #0f7c8c;   /* bleu-vert médical */
+  --couleur-sombre: #12355b;       /* bleu marine */
+  --couleur-accent: #f26b5b;       /* corail */
+  --couleur-claire: #eef7f8;       /* fond clair */
+  --couleur-texte: #2b3440;
+  --rayon: 12px;
+  --ombre: 0 8px 24px rgb(18 53 91 / 10%);
+}
+
+/* ---------- 2. Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--couleur-texte);
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: var(--couleur-sombre);
+  font-weight: 700;
+}
+
+a {
+  color: var(--couleur-principale);
+}
+
+a:hover {
+  color: var(--couleur-sombre);
+}
+
+/* Titre de section avec petite barre de couleur */
+.titre-section {
+  position: relative;
+  margin-bottom: 2rem;
+  padding-bottom: .75rem;
+  text-align: center;
+}
+
+.titre-section::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 70px;
+  height: 4px;
+  background: var(--couleur-accent);
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-claire {
+  background-color: var(--couleur-claire);
+}
+
+/* ---------- 3. Barre supérieure et menu ---------- */
+.barre-info {
+  background: var(--couleur-sombre);
+  color: #ffffff;
+  font-size: .9rem;
+}
+
+.barre-info a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navbar-cabinet {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 6%);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  color: var(--couleur-sombre);
+  font-weight: 700;
+}
+
+.navbar-brand img {
+  width: 44px;
+  height: 44px;
+}
+
+.navbar-cabinet .nav-link {
+  color: var(--couleur-sombre);
+  font-weight: 600;
+  padding: .5rem 1rem;
+  border-radius: 8px;
+}
+
+.navbar-cabinet .nav-link:hover,
+.navbar-cabinet .nav-link:focus-visible {
+  background: var(--couleur-claire);
+  color: var(--couleur-principale);
+}
+
+/* Lien de la page courante */
+.navbar-cabinet .nav-link.active {
+  background: var(--couleur-principale);
+  color: #ffffff;
+}
+
+/* ---------- 4. Boutons personnalisés ---------- */
+.btn-cabinet {
+  background: var(--couleur-principale);
+  border-color: var(--couleur-principale);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-cabinet:hover,
+.btn-cabinet:focus-visible {
+  background: var(--couleur-sombre);
+  border-color: var(--couleur-sombre);
+  color: #ffffff;
+}
+
+.btn-accent {
+  background: var(--couleur-accent);
+  border-color: var(--couleur-accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus-visible {
+  background: #d9503f;
+  border-color: #d9503f;
+  color: #ffffff;
+}
+
+/* ---------- 5. Carrousel ---------- */
+.carousel-item img {
+  height: 480px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 20%;
+  text-align: left;
+  max-width: 520px;
+  left: 8%;
+  right: auto;
+}
+
+.carousel-caption h2 {
+  color: #ffffff;
+  font-size: 2.4rem;
+}
+
+/* ---------- 6. Jumbotron (bandeau de présentation) ---------- */
+.jumbotron-cabinet {
+  background: var(--couleur-claire);
+  border-left: 6px solid var(--couleur-principale);
+  border-radius: var(--rayon);
+  padding: 3rem 2rem;
+}
+
+/* Bandeau titre des pages intérieures */
+.bandeau-page {
+  background: linear-gradient(120deg, var(--couleur-principale), var(--couleur-sombre));
+  color: #ffffff;
+  padding: 3.5rem 0;
+  text-align: center;
+}
+
+.bandeau-page h1 {
+  color: #ffffff;
+}
+
+.bandeau-page .breadcrumb {
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.bandeau-page .breadcrumb a,
+.bandeau-page .breadcrumb-item.active,
+.bandeau-page .breadcrumb-item + .breadcrumb-item::before {
+  color: #ffffff;
+}
+
+/* ---------- 7. Cartes ---------- */
+.carte {
+  height: 100%;
+  border: none;
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.carte:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgb(18 53 91 / 18%);
+}
+
+.icone-service {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  background: var(--couleur-claire);
+  font-size: 2rem;
+}
+
+.carte-medecin img {
+  border-radius: var(--rayon) var(--rayon) 0 0;
+}
+
+.specialite {
+  color: var(--couleur-accent);
+  font-weight: 600;
+}
+
+/* Chiffres clés */
+.chiffre {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--couleur-principale);
+}
+
+/* ---------- 8. Tableaux ---------- */
+.tableau-cabinet {
+  border-radius: var(--rayon);
+  overflow: hidden;
+  box-shadow: var(--ombre);
+}
+
+.tableau-cabinet thead th {
+  background: var(--couleur-sombre);
+  color: #ffffff;
+}
+
+.tableau-cabinet caption {
+  caption-side: top;
+  color: var(--couleur-sombre);
+  font-weight: 600;
+}
+
+.tableau-cabinet td.ferme {
+  --bs-table-color-state: var(--couleur-accent);
+  color: var(--couleur-accent);
+  font-weight: 600;
+}
+
+/* ---------- 9. Formulaires (fieldset / legend comme dans le cours) ---------- */
+.formulaire {
+  background: #ffffff;
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  padding: 2rem;
+}
+
+.formulaire fieldset {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #cfe0e4;
+  border-radius: var(--rayon);
+}
+
+.formulaire legend {
+  float: none;
+  width: auto;
+  padding: 0 .5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--couleur-principale);
+}
+
+.formulaire .form-control:focus,
+.formulaire .form-select:focus {
+  border-color: var(--couleur-principale);
+  box-shadow: 0 0 0 .2rem rgb(15 124 140 / 25%);
+}
+
+.obligatoire {
+  color: var(--couleur-accent);
+}
+
+/* ---------- 10. Contact ---------- */
+.bloc-contact {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.bloc-contact .icone-service {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  font-size: 1.4rem;
+  margin-bottom: 0;
+}
+
+.carte-plan {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: var(--rayon);
+}
+
+/* ---------- 11. Pied de page ---------- */
+.pied-page {
+  background: var(--couleur-sombre);
+  color: #d6e2ee;
+  padding: 3rem 0 1rem;
+}
+
+.pied-page h2 {
+  color: #ffffff;
+  font-size: 1.15rem;
+}
+
+.pied-page a {
+  color: #d6e2ee;
+  text-decoration: none;
+}
+
+.pied-page a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.pied-page ul {
+  list-style: none;
+  padding: 0;
+}
+
+.copyright {
+  border-top: 1px solid rgb(255 255 255 / 15%);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: .9rem;
+  text-align: center;
+}
+
+/* ---------- 12. Responsive (media queries) ---------- */
+@media (max-width: 991px) {
+  .navbar-cabinet .nav-link {
+    margin: .2rem 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 320px;
+  }
+
+  .carousel-caption {
+    bottom: 10%;
+    left: 6%;
+    right: 6%;
+    max-width: none;
+  }
+
+  .carousel-caption h2 {
+    font-size: 1.5rem;
+  }
+
+  .section {
+    padding: 2.5rem 0;
+  }
+
+  .formulaire {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .barre-info {
+    text-align: center;
+  }
+
+  .jumbotron-cabinet {
+    padding: 2rem 1.25rem;
+  }
+
+  .chiffre {
+    font-size: 2rem;
+  }
+}
+
+/* Lisibilité du texte du carrousel sur les images */
+.carousel-caption h2,
+.carousel-caption p {
+  text-shadow: 0 2px 8px rgb(0 0 0 / 45%);
+}
