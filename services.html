@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Les spécialités du Cabinet Médical Al Amal : médecine générale, pédiatrie, cardiologie, dermatologie.">
+    <title>Services - Cabinet Médical Al Amal</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== En-tête : barre d'informations + menu de navigation ===== -->
+    <header class="sticky-top">
+        <div class="barre-info py-2">
+            <div class="container d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <span>📍 12 rue de la Santé, Tunis</span>
+                <span>📞 <a href="tel:+21671000000">71 000 000</a> &nbsp;|&nbsp; 🕗 Lun - Sam : 8h - 18h</span>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-cabinet">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.svg" alt="Logo du cabinet">
+                    Cabinet Al Amal
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="medecins.html">Médecins</a></li>
+                        <li class="nav-item"><a class="nav-link" href="horaires.html">Horaires &amp; tarifs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <a class="btn btn-accent ms-lg-3 mt-2 mt-lg-0" href="rendez-vous.html">Prendre rendez-vous</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===== Bandeau titre ===== -->
+        <section class="bandeau-page">
+            <div class="container">
+                <h1>Nos services</h1>
+                <nav aria-label="Fil d'Ariane">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Accueil</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Services</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="titre-section">Nos spécialités médicales</h2>
+                <p class="text-center mb-5">Cliquez sur « En savoir plus » pour découvrir le détail de chaque spécialité.</p>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card carte p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">🩺</span>
+                                <h3 class="h5 card-title">Médecine générale</h3>
+                                <p class="card-text">Premier contact avec le patient : diagnostic, traitement et orientation.</p>
+                                <button type="button" class="btn btn-cabinet" data-bs-toggle="modal" data-bs-target="#modalGenerale">En savoir plus</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card carte p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">👶</span>
+                                <h3 class="h5 card-title">Pédiatrie</h3>
+                                <p class="card-text">Soins et suivi des bébés, enfants et adolescents jusqu'à 16 ans.</p>
+                                <button type="button" class="btn btn-cabinet" data-bs-toggle="modal" data-bs-target="#modalPediatrie">En savoir plus</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card carte p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">❤️</span>
+                                <h3 class="h5 card-title">Cardiologie</h3>
+                                <p class="card-text">Prévention, dépistage et suivi des maladies du cœur et des vaisseaux.</p>
+                                <button type="button" class="btn btn-cabinet" data-bs-toggle="modal" data-bs-target="#modalCardiologie">En savoir plus</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card carte p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">🧴</span>
+                                <h3 class="h5 card-title">Dermatologie</h3>
+                                <p class="card-text">Diagnostic et traitement des maladies de la peau, des cheveux et des ongles.</p>
+                                <button type="button" class="btn btn-cabinet" data-bs-toggle="modal" data-bs-target="#modalDermatologie">En savoir plus</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card carte p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">💉</span>
+                                <h3 class="h5 card-title">Vaccination</h3>
+                                <p class="card-text">Calendrier vaccinal des enfants, rappels adultes et vaccins de voyage.</p>
+                                <a class="btn btn-cabinet" href="rendez-vous.html">Prendre rendez-vous</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card carte p-3">
+                            <div class="card-body">
+                                <span class="icone-service" aria-hidden="true">🧪</span>
+                                <h3 class="h5 card-title">Analyses &amp; bilans</h3>
+                                <p class="card-text">Prise de sang sur place et bilans de santé complets.</p>
+                                <a class="btn btn-cabinet" href="rendez-vous.html">Prendre rendez-vous</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Pourquoi nous choisir (liste) ===== -->
+        <section class="section section-claire">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <h2>Pourquoi nous choisir ?</h2>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-transparent">✔️ Médecins diplômés et expérimentés</li>
+                            <li class="list-group-item bg-transparent">✔️ Équipements médicaux modernes</li>
+                            <li class="list-group-item bg-transparent">✔️ Prise de rendez-vous rapide en ligne</li>
+                            <li class="list-group-item bg-transparent">✔️ Cabinet accessible aux personnes à mobilité réduite</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <figure class="text-center mb-0">
+                            <img src="images/slide-accueil.svg" class="img-fluid rounded-3 shadow" alt="Croix médicale">
+                            <figcaption class="mt-2 text-muted">Un cabinet moderne au service des patients</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Modales Bootstrap ===== -->
+        <div class="modal fade" id="modalGenerale" tabindex="-1" aria-labelledby="titreGenerale" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5" id="titreGenerale">🩺 Médecine générale</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Le médecin généraliste assure :</p>
+                        <ul>
+                            <li>les consultations pour maladies courantes ;</li>
+                            <li>le suivi du diabète et de l'hypertension ;</li>
+                            <li>les certificats médicaux ;</li>
+                            <li>l'orientation vers un spécialiste.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                        <a href="rendez-vous.html" class="btn btn-cabinet">Prendre rendez-vous</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalPediatrie" tabindex="-1" aria-labelledby="titrePediatrie" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5" id="titrePediatrie">👶 Pédiatrie</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <ul>
+                            <li>suivi de la croissance et du développement ;</li>
+                            <li>vaccinations obligatoires ;</li>
+                            <li>maladies infantiles et allergies ;</li>
+                            <li>conseils d'alimentation.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                        <a href="rendez-vous.html" class="btn btn-cabinet">Prendre rendez-vous</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalCardiologie" tabindex="-1" aria-labelledby="titreCardiologie" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5" id="titreCardiologie">❤️ Cardiologie</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <ul>
+                            <li>électrocardiogramme (ECG) ;</li>
+                            <li>échographie cardiaque ;</li>
+                            <li>holter tensionnel ;</li>
+                            <li>bilan avant activité sportive.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                        <a href="rendez-vous.html" class="btn btn-cabinet">Prendre rendez-vous</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalDermatologie" tabindex="-1" aria-labelledby="titreDermatologie" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5" id="titreDermatologie">🧴 Dermatologie</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <ul>
+                            <li>acné, eczéma, psoriasis ;</li>
+                            <li>dépistage des grains de beauté ;</li>
+                            <li>chute de cheveux ;</li>
+                            <li>allergies cutanées.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                        <a href="rendez-vous.html" class="btn btn-cabinet">Prendre rendez-vous</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== Pied de page ===== -->
+    <footer class="pied-page">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h2>Cabinet Médical Al Amal</h2>
+                    <p>Des soins de proximité pour toute la famille, dans un cadre moderne et bienveillant.</p>
+                </div>
+                <div class="col-md-4">
+                    <h2>Liens rapides</h2>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="medecins.html">Médecins</a></li>
+                        <li><a href="horaires.html">Horaires &amp; tarifs</a></li>
+                        <li><a href="rendez-vous.html">Rendez-vous</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h2>Contact</h2>
+                    <address>
+                        12 rue de la Santé, 1002 Tunis<br>
+                        Tél : <a href="tel:+21671000000">71 000 000</a><br>
+                        E-mail : <a href="mailto:contact@cabinet-alamal.tn">contact@cabinet-alamal.tn</a>
+                    </address>
+                </div>
+            </div>
+            <p class="copyright mb-0">&copy; 2026 Cabinet Médical Al Amal - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
