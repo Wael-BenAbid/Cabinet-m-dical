@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Horaires des consultations et tarifs du Cabinet Médical Al Amal.">
+    <title>Horaires et tarifs - Cabinet Médical Al Amal</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== En-tête : barre d'informations + menu de navigation ===== -->
+    <header class="sticky-top">
+        <div class="barre-info py-2">
+            <div class="container d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <span>📍 12 rue de la Santé, Tunis</span>
+                <span>📞 <a href="tel:+21671000000">71 000 000</a> &nbsp;|&nbsp; 🕗 Lun - Sam : 8h - 18h</span>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-cabinet">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.svg" alt="Logo du cabinet">
+                    Cabinet Al Amal
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="medecins.html">Médecins</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="horaires.html">Horaires &amp; tarifs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <a class="btn btn-accent ms-lg-3 mt-2 mt-lg-0" href="rendez-vous.html">Prendre rendez-vous</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===== Bandeau titre ===== -->
+        <section class="bandeau-page">
+            <div class="container">
+                <h1>Horaires &amp; tarifs</h1>
+                <nav aria-label="Fil d'Ariane">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Accueil</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Horaires &amp; tarifs</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <!-- ===== Tableau 1 : horaires des consultations ===== -->
+        <section class="section">
+            <div class="container">
+                <h2 class="titre-section">Horaires des consultations</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle text-center tableau-cabinet">
+                        <caption>Planning hebdomadaire des médecins</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Médecin</th>
+                                <th scope="col">Lundi</th>
+                                <th scope="col">Mardi</th>
+                                <th scope="col">Mercredi</th>
+                                <th scope="col">Jeudi</th>
+                                <th scope="col">Vendredi</th>
+                                <th scope="col">Samedi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Dr Trabelsi<br><small class="text-muted">Généraliste</small></th>
+                                <td>8h - 18h</td>
+                                <td>8h - 18h</td>
+                                <td>8h - 13h</td>
+                                <td>8h - 18h</td>
+                                <td>8h - 18h</td>
+                                <td>8h - 13h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dr Ben Salah<br><small class="text-muted">Pédiatre</small></th>
+                                <td>9h - 17h</td>
+                                <td class="ferme">Fermé</td>
+                                <td>9h - 17h</td>
+                                <td>9h - 17h</td>
+                                <td>9h - 17h</td>
+                                <td>9h - 12h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dr Jaziri<br><small class="text-muted">Cardiologue</small></th>
+                                <td>14h - 18h</td>
+                                <td>8h - 13h</td>
+                                <td class="ferme">Fermé</td>
+                                <td>14h - 18h</td>
+                                <td>8h - 13h</td>
+                                <td class="ferme">Fermé</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dr Gharbi<br><small class="text-muted">Dermatologue</small></th>
+                                <td class="ferme">Fermé</td>
+                                <td>9h - 16h</td>
+                                <td>9h - 16h</td>
+                                <td class="ferme">Fermé</td>
+                                <td>9h - 16h</td>
+                                <td>9h - 13h</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="alert alert-warning mt-4" role="alert">
+                    ⚠️ Le cabinet est fermé le <strong>dimanche</strong> et les jours fériés. En cas d'urgence, appelez le <strong>190</strong>.
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Tableau 2 : tarifs ===== -->
+        <section class="section section-claire">
+            <div class="container">
+                <h2 class="titre-section">Tarifs des consultations</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="table-responsive">
+                            <table class="table table-bordered bg-white align-middle tableau-cabinet">
+                                <caption>Tarifs indicatifs en dinars tunisiens (DT)</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Acte médical</th>
+                                        <th scope="col">Durée</th>
+                                        <th scope="col">Tarif</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Consultation générale</td>
+                                        <td>20 min</td>
+                                        <td>50 DT</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Consultation pédiatrique</td>
+                                        <td>30 min</td>
+                                        <td>60 DT</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Consultation cardiologique + ECG</td>
+                                        <td>40 min</td>
+                                        <td>90 DT</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Consultation dermatologique</td>
+                                        <td>30 min</td>
+                                        <td>70 DT</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Vaccination (hors prix du vaccin)</td>
+                                        <td>15 min</td>
+                                        <td>20 DT</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="3" class="text-muted small">Paiement en espèces ou par carte. Les consultations sont conventionnées CNAM.</td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Pied de page ===== -->
+    <footer class="pied-page">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h2>Cabinet Médical Al Amal</h2>
+                    <p>Des soins de proximité pour toute la famille, dans un cadre moderne et bienveillant.</p>
+                </div>
+                <div class="col-md-4">
+                    <h2>Liens rapides</h2>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="medecins.html">Médecins</a></li>
+                        <li><a href="horaires.html">Horaires &amp; tarifs</a></li>
+                        <li><a href="rendez-vous.html">Rendez-vous</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h2>Contact</h2>
+                    <address>
+                        12 rue de la Santé, 1002 Tunis<br>
+                        Tél : <a href="tel:+21671000000">71 000 000</a><br>
+                        E-mail : <a href="mailto:contact@cabinet-alamal.tn">contact@cabinet-alamal.tn</a>
+                    </address>
+                </div>
+            </div>
+            <p class="copyright mb-0">&copy; 2026 Cabinet Médical Al Amal - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
