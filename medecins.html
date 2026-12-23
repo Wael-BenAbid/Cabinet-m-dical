@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="L'équipe médicale du Cabinet Al Amal : généraliste, pédiatre, cardiologue et dermatologue.">
+    <title>Médecins - Cabinet Médical Al Amal</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== En-tête : barre d'informations + menu de navigation ===== -->
+    <header class="sticky-top">
+        <div class="barre-info py-2">
+            <div class="container d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <span>📍 12 rue de la Santé, Tunis</span>
+                <span>📞 <a href="tel:+21671000000">71 000 000</a> &nbsp;|&nbsp; 🕗 Lun - Sam : 8h - 18h</span>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-cabinet">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.svg" alt="Logo du cabinet">
+                    Cabinet Al Amal
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="medecins.html">Médecins</a></li>
+                        <li class="nav-item"><a class="nav-link" href="horaires.html">Horaires &amp; tarifs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <a class="btn btn-accent ms-lg-3 mt-2 mt-lg-0" href="rendez-vous.html">Prendre rendez-vous</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===== Bandeau titre ===== -->
+        <section class="bandeau-page">
+            <div class="container">
+                <h1>Notre équipe médicale</h1>
+                <nav aria-label="Fil d'Ariane">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Accueil</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Médecins</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="titre-section">Nos médecins</h2>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3">
+                        <article class="card carte carte-medecin">
+                            <img src="images/medecin-1.svg" class="card-img-top" alt="Portrait du Dr Sami Trabelsi">
+                            <div class="card-body text-center">
+                                <h3 class="h5 card-title">Dr Sami Trabelsi</h3>
+                                <p class="specialite">Médecin généraliste</p>
+                                <p class="card-text">15 ans d'expérience, suivi des maladies chroniques.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 text-center pb-3">
+                                <a href="rendez-vous.html" class="btn btn-cabinet btn-sm">Prendre rendez-vous</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <article class="card carte carte-medecin">
+                            <img src="images/medecin-2.svg" class="card-img-top" alt="Portrait du Dr Leila Ben Salah">
+                            <div class="card-body text-center">
+                                <h3 class="h5 card-title">Dr Leila Ben Salah</h3>
+                                <p class="specialite">Pédiatre</p>
+                                <p class="card-text">Spécialiste du nourrisson et de l'enfant.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 text-center pb-3">
+                                <a href="rendez-vous.html" class="btn btn-cabinet btn-sm">Prendre rendez-vous</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <article class="card carte carte-medecin">
+                            <img src="images/medecin-3.svg" class="card-img-top" alt="Portrait du Dr Karim Jaziri">
+                            <div class="card-body text-center">
+                                <h3 class="h5 card-title">Dr Karim Jaziri</h3>
+                                <p class="specialite">Cardiologue</p>
+                                <p class="card-text">ECG, échographie et prévention cardiovasculaire.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 text-center pb-3">
+                                <a href="rendez-vous.html" class="btn btn-cabinet btn-sm">Prendre rendez-vous</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <article class="card carte carte-medecin">
+                            <img src="images/medecin-4.svg" class="card-img-top" alt="Portrait du Dr Amira Gharbi">
+                            <div class="card-body text-center">
+                                <h3 class="h5 card-title">Dr Amira Gharbi</h3>
+                                <p class="specialite">Dermatologue</p>
+                                <p class="card-text">Maladies de la peau et dermatologie esthétique.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 text-center pb-3">
+                                <a href="rendez-vous.html" class="btn btn-cabinet btn-sm">Prendre rendez-vous</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Équipe paramédicale ===== -->
+        <section class="section section-claire">
+            <div class="container">
+                <h2 class="titre-section">L'équipe d'accueil et de soins</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="alert alert-info mb-0" role="alert">
+                            <h3 class="alert-heading h5">Secrétariat médical</h3>
+                            <p class="mb-0">Notre secrétariat vous accueille et gère vos rendez-vous du lundi au samedi.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="alert alert-success mb-0" role="alert">
+                            <h3 class="alert-heading h5">Infirmerie</h3>
+                            <p class="mb-0">Prises de sang, pansements et injections sur place, avec ou sans rendez-vous.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Pied de page ===== -->
+    <footer class="pied-page">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h2>Cabinet Médical Al Amal</h2>
+                    <p>Des soins de proximité pour toute la famille, dans un cadre moderne et bienveillant.</p>
+                </div>
+                <div class="col-md-4">
+                    <h2>Liens rapides</h2>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="medecins.html">Médecins</a></li>
+                        <li><a href="horaires.html">Horaires &amp; tarifs</a></li>
+                        <li><a href="rendez-vous.html">Rendez-vous</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h2>Contact</h2>
+                    <address>
+                        12 rue de la Santé, 1002 Tunis<br>
+                        Tél : <a href="tel:+21671000000">71 000 000</a><br>
+                        E-mail : <a href="mailto:contact@cabinet-alamal.tn">contact@cabinet-alamal.tn</a>
+                    </address>
+                </div>
+            </div>
+            <p class="copyright mb-0">&copy; 2026 Cabinet Médical Al Amal - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
